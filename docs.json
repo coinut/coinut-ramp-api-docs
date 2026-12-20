@@ -7,7 +7,10 @@
     "light": "#334155",
     "dark": "#020617"
   },
-  "favicon": "images/favicon.ico",
+  "favicon": {
+    "light": "/images/hexarails-favicon-192.png",
+    "dark": "/images/hexarails-favicon-192.png"
+  },
   "logo": {
     "light": "/images/hexarails-docs-logo-dark.png",
     "dark": "/images/hexarails-docs-logo-light.png"
