@@ -1,11 +1,11 @@
 ---
 title: "Authentication"
-description: "How to authenticate with Coinut Ramp APIs using HMAC-SHA256 request signing."
+description: "How to authenticate with HexaRails.ai's APIs using HMAC-SHA256 request signing."
 ---
 
 ## Overview
 
-Every request to the Coinut Ramp API must be cryptographically signed using **HMAC-SHA256**. The server verifies the signature against your **API Secret** stored on the Coinut side. Requests with a missing, malformed, or invalid signature (or an unrecognized API key) are rejected with `401 Unauthorized`.
+Every request to the HexaRails.ai's APIs must be cryptographically signed using **HMAC-SHA256**. The server verifies the signature against your **API Secret** stored on the Coinut side. Requests with a missing, malformed, or invalid signature (or an unrecognized API key) are rejected with `401 Unauthorized`.
 
 ## Required Headers
 
@@ -347,5 +347,3 @@ The `X-Timestamp` must be a **Unix timestamp in seconds** (not milliseconds or m
 <Warning>
   Because only one key pair can be active at a time, any request signed with the old secret will start failing with `401 Unauthorized` the moment the new pair is saved — including in-flight requests from instances that haven't picked up the new secret yet. Roll out the new secret to every instance as close to simultaneously as your deployment tooling allows.
 </Warning>
-
-## 
