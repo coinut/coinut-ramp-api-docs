@@ -12,8 +12,8 @@
     "dark": "/images/hexarails-favicon-192.png"
   },
   "logo": {
-    "light": "/images/hexarails-docs-logo-dark.png",
-    "dark": "/images/hexarails-docs-logo-light.png"
+    "light": "/images/hexarails-docs-logo-light.png",
+    "dark": "/images/hexarails-docs-logo-dark.png"
   },
   "api": {
     "openapi": "https://ramp-sandbox.hexarails.ai/api/docs-json",
