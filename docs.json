@@ -9,8 +9,8 @@
   },
   "favicon": "images/favicon.ico",
   "logo": {
-    "light": "images/logo-light.png",
-    "dark": "images/logo-dark.png"
+    "light": "/images/hexarails-docs-logo-dark.png",
+    "dark": "/images/hexarails-docs-logo-light.png"
   },
   "api": {
     "openapi": "https://ramp-sandbox.hexarails.ai/api/docs-json",
